@@ -8,6 +8,12 @@ The optional adapter has been tested against Microsoft Agent Governance Toolkit 
 
 It is not maintained, certified, sponsored, or endorsed by Microsoft, and Microsoft AGT does not depend on PALO.
 
+## Architecture infographic
+
+![PALO and Microsoft AGT interoperability workflow and responsibility boundary](https://raw.githubusercontent.com/wiki/sev7enITA/PALOframework/images/palo-microsoft-agt-interoperability-infographic-en.png)
+
+The visual summarizes the vendor-neutral handoff, the ACS `pre_tool_call` decision boundary, and the PALO-controlled execution, receipt, post-state verification, and incident workflow.
+
 ## Complementary responsibility boundary
 
 Microsoft AGT ACS acts as a replaceable pre-action policy provider. PALO retains its vendor-neutral governance and outcome-assurance lifecycle.
