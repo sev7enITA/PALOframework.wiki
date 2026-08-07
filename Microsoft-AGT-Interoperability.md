@@ -10,7 +10,7 @@ It is not maintained, certified, sponsored, or endorsed by Microsoft, and Micros
 
 ## Architecture infographic
 
-![PALO and Microsoft AGT interoperability workflow and responsibility boundary](https://raw.githubusercontent.com/wiki/sev7enITA/PALOframework/images/palo-microsoft-agt-interoperability-infographic-en.png)
+[![PALO and Microsoft AGT interoperability workflow and responsibility boundary](https://raw.githubusercontent.com/sev7enITA/PALOframework/6f806bf8557c3fadbdb9676f93a894853ea102d3/assets/palo-ai-integrations/microsoft-agt/palo-microsoft-agt-interoperability-workflow.png)](https://github.com/sev7enITA/PALOframework/blob/6f806bf8557c3fadbdb9676f93a894853ea102d3/assets/palo-ai-integrations/microsoft-agt/palo-microsoft-agt-interoperability-workflow.png)
 
 The visual summarizes the vendor-neutral handoff, the ACS `pre_tool_call` decision boundary, and the PALO-controlled execution, receipt, post-state verification, and incident workflow.
 
