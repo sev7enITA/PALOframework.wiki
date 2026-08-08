@@ -8,6 +8,8 @@ The optional adapter has been tested against Microsoft Agent Governance Toolkit 
 
 It is not maintained, certified, sponsored, or endorsed by Microsoft, and Microsoft AGT does not depend on PALO.
 
+The interoperability boundary is currently open for maintainer and practitioner evaluation in [Microsoft AGT Discussion #3647](https://github.com/microsoft/agent-governance-toolkit/discussions/3647).
+
 ## Architecture infographic
 
 [![PALO and Microsoft AGT interoperability workflow and responsibility boundary](https://raw.githubusercontent.com/sev7enITA/PALOframework/6f806bf8557c3fadbdb9676f93a894853ea102d3/assets/palo-ai-integrations/microsoft-agt/palo-microsoft-agt-interoperability-workflow.png)](https://github.com/sev7enITA/PALOframework/blob/6f806bf8557c3fadbdb9676f93a894853ea102d3/assets/palo-ai-integrations/microsoft-agt/palo-microsoft-agt-interoperability-workflow.png)
@@ -63,4 +65,6 @@ AGT decides whether the proposed action may proceed under its runtime policy. PA
 - [Version-pinned integration quickstart](https://github.com/sev7enITA/PALOframework/tree/main/examples/agentic-interface/integrations/microsoft-agt)
 - [Technical proposal](https://github.com/sev7enITA/PALOframework/blob/main/docs/integrations/palo-microsoft-agt-proposal.md)
 - [Published evaluation news](https://github.com/sev7enITA/PALOframework/blob/main/docs/community/palo-microsoft-agt-interoperability-proposal.md)
-- [Pull request #6](https://github.com/sev7enITA/PALOframework/pull/6)
+- [Merged PALO integration pull request #6](https://github.com/sev7enITA/PALOframework/pull/6)
+- [Verified architecture infographic](https://github.com/sev7enITA/PALOframework/blob/6f806bf8557c3fadbdb9676f93a894853ea102d3/assets/palo-ai-integrations/microsoft-agt/palo-microsoft-agt-interoperability-workflow.png)
+- [Microsoft AGT maintainer discussion #3647](https://github.com/microsoft/agent-governance-toolkit/discussions/3647)
