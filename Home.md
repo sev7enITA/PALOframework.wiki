@@ -2,6 +2,8 @@
 
 **Principled AI Lifecycle Orchestration**
 
+Current public baselines: **PALO Web 3.1.0** (23 August 2026) and the independently versioned **PALO-AI 2.7.0 developer preview** (25 August 2026).
+
 PALO is an open-source framework and toolkit for operational AI governance. It helps organizations translate principles, laws, standards, and risk signals into lifecycle decisions, controls, evidence, KPIs/KRIs, review gates, and accountable outcomes.
 
 > PALO is a governance support framework. It is not a certification body, does not provide legal advice, and does not replace organization-owned identity, security, risk, legal, audit, or assurance functions.
@@ -30,9 +32,10 @@ PALO supports governance from initial purpose through retirement:
 
 - [Live PALO website](https://paloframework.org)
 - [Stakeholder onboarding](https://paloframework.org/designs/theory-to-practice-infographic/#onboarding)
-- [Documentation Hub](https://paloframework.org/PALO_DocumentationHub.html)
+- [Documentation Library](https://paloframework.org/PALO_DocumentationLibrary.html)
 - [Platform Map](https://paloframework.org/PALO_PlatformMap.html)
 - [Assessment Path](https://paloframework.org/PALO_AssessmentPath.html)
+- [Release verification record](Release-Verification)
 - [Repository README](https://github.com/sev7enITA/PALOframework#readme)
 - [Release history](https://github.com/sev7enITA/PALOframework/blob/main/CHANGELOG.md)
 
@@ -50,7 +53,10 @@ The adapter is a community interoperability proposal maintained by PALO. It is n
 ## Project status
 
 - The static PALO website and governance tools are the supported public experience.
-- PALO-AI v2.5, the reference runtime, Governance Hub, MCP transports, approval flows, and connector examples are developer previews for isolated evaluation.
+- PALO 3.1 provides the current governance control-plane and semantic baseline. PALO-AI is versioned independently.
+- PALO-AI v2.7, the reference runtime, Governance Hub, MCP transports, approval flows, data-assurance contracts, and connector examples are developer previews for isolated evaluation.
+- PALO-AI v2.7 adds Action Claim 1.4, payload-minimized external context evidence, purpose-bound Data Fitness Decisions, signed Data Disclosure Contracts and Receipts, AI system and agent registry records, tenant-bound MCP operations, and continuous invalidation.
+- The capability inventory contains 40 tracked capabilities: 5 implemented, 28 prototype, 7 specified, and 0 production-ready.
 - Preview components must not be treated as production authorization services or unavoidable security boundaries.
 - Production use requires organization-owned identity, access control, key custody, tenant isolation, monitoring, resilience, retention, legal review, and independent security assurance.
 
@@ -62,4 +68,3 @@ PALO is MIT-licensed and welcomes evidence-based contributions, documentation im
 - [GitHub issues](https://github.com/sev7enITA/PALOframework/issues)
 - [Community page](https://paloframework.org/PALO_Community.html)
 - [MIT License](https://github.com/sev7enITA/PALOframework/blob/main/LICENSE)
-

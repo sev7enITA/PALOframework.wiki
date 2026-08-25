@@ -27,9 +27,15 @@ npm run validate:dist
 npm run build:check
 ```
 
+The complete P0 sequence also installs the checksum-verified OPA binary, validates the agentic contracts and reference runtime, builds the allowlisted distribution, checks its exact inventory, and runs browser smoke tests:
+
+```bash
+npm run p0
+```
+
 ## Evaluate the PALO-AI developer preview
 
-The reference runtime requires Node.js 20 or newer and OPA. Use it only with synthetic data and non-consequential tools.
+The current repository requires Node.js 22 or newer and OPA. Use the reference runtime only with synthetic data and non-consequential tools.
 
 ```bash
 npm ci
@@ -41,10 +47,12 @@ npm run palo:mcp
 
 Do not connect the preview to production agents, sensitive data, privileged credentials, or consequential systems. Review the [production-readiness route](https://paloframework.org/PALO_AIProductionReadiness.html) before designing any deployment.
 
+PALO-AI v2.7 includes an executable data-assurance reference path for Action Claim 1.4. It binds current Data Fitness and signed Disclosure Contract digests to the claim, emits disclosure receipts, and invalidates prior allows after relevant assurance signals. These mechanisms remain prototypes and do not make the bundled SQLite/in-process runtime production-ready.
+
 ## Suggested learning path
 
 1. Read [Governance Routes](Governance-Routes).
 2. Complete the stakeholder onboarding.
 3. Use the Assessment Path to create a local evidence bundle.
-4. Review the Documentation Hub and Platform Map.
+4. Review the Documentation Library, Platform Map, and [release verification record](Release-Verification).
 5. For delegated actions, continue to [PALO-AI and Agentic Assurance](PALO-AI-and-Agentic-Assurance).

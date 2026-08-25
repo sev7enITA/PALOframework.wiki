@@ -27,15 +27,16 @@ PALO-AI is the technical control-plane developer preview. It operationalizes sel
 
 Its full-cycle assurance path includes:
 
-1. immutable Action Claim;
-2. authority profile and Effect Contract;
-3. fail-closed policy evaluation;
-4. digest-bound human approval where required;
-5. one-time execution capability;
-6. trusted executor receipt;
-7. authoritative post-state verification;
-8. verified, mismatch, or inconclusive outcome;
-9. Case File evidence and incident hold.
+1. immutable Action Claim, including the Action Claim 1.4 data-assurance profile where applicable;
+2. authority context, tenant binding, Effect Contract, and current evidence digests;
+3. purpose-bound Data Fitness Decision and signed Data Disclosure Contract for governed data use;
+4. fail-closed policy evaluation;
+5. digest-bound human approval where required;
+6. one-time execution capability;
+7. trusted executor and disclosure receipts;
+8. authoritative post-state and disclosure verification;
+9. verified, mismatch, or inconclusive outcome;
+10. Case File evidence, continuous invalidation, and incident hold.
 
 ## Relationship among the routes
 
@@ -46,3 +47,5 @@ Its full-cycle assurance path includes:
 | PALO-AI | Technical enforcement and outcome-assurance patterns | Developers, platform engineers, security engineers | Developer preview |
 
 PALO-AI does not replace the complete framework, and PALO-AM is not a competing product. Both are governed extensions within the PALO umbrella.
+
+The current PALO-AI 2.7 capability inventory tracks 40 capabilities. None is classified as production-ready; the bundled runtime remains denied by its strict production profile.

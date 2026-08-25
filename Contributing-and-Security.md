@@ -23,6 +23,6 @@ Do not test PALO previews against systems, accounts, data, or tools that you do 
 
 ## Developer-preview expectations
 
-The PALO-AI v2.5 runtime, Governance Hub, remote transports, approval flows, evidence chain, governed-execution adapters, and n8n/Dify/Microsoft AGT examples are reference implementations for isolated evaluation.
+The PALO-AI v2.7 runtime, Governance Hub, remote transports, approval flows, evidence and disclosure chains, data-assurance contracts, governed-execution adapters, and n8n/Dify/Microsoft AGT examples are reference implementations for isolated evaluation.
 
 They do not replace production controls for principal identity, RBAC/ABAC, separation of duties, KMS/HSM custody, tenant isolation, signed policy promotion, service identity, high availability, backup and recovery, external evidence anchoring, incident operations, legal review, penetration testing, or cryptographic assessment.

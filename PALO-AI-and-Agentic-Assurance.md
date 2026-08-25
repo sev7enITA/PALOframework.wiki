@@ -1,11 +1,12 @@
 # PALO-AI and Agentic Assurance
 
-PALO-AI addresses a central control problem in agentic automation: permission to act is not proof that the intended outcome occurred.
+PALO-AI is the independently versioned technical developer preview within the PALO umbrella. The current public baseline is PALO-AI 2.7.0.
 
 ## Full-cycle workflow
 
 ```text
-Action Claim + Authority Profile + Effect Contract
+Action Claim + Authority Context + Effect Contract
+          + current Data Fitness / Disclosure digests
                          |
                          v
 Fail-closed policy evaluation
@@ -17,6 +18,7 @@ Digest-bound approval + one-time capability
                          |
                          v
 Trusted executor + signed receipt
+          + signed disclosure receipt
                          |
                          v
 Authoritative post-state verification
@@ -49,6 +51,23 @@ Evidence produced by the governed executor and correlated to the exact claim, de
 
 An independent read of business state. Tool success messages and policy verdicts are not treated as sufficient proof that the requested effect occurred.
 
+## Data assurance in PALO-AI 2.7
+
+Action Claim 1.4 binds agent authority and the requested data operation to current, purpose-bound assurance records before policy evaluation and one-time capability issuance.
+
+The reference implementation includes:
+
+- payload-minimized external context evidence with source-payload digests;
+- deterministic Data Fitness Decisions tied to purpose, policy version, freshness, quality, classification, lineage, and access claims;
+- signed Data Disclosure Contracts covering rows, fields, sensitive categories, redaction, provider, model, endpoint, region, retention, export, and output schema;
+- signed Disclosure Receipts correlated with the Execution Receipt;
+- AI system, agent, tenant, policy, and evidence registry records;
+- continuous-assurance signals that invalidate prior fitness decisions and revoke matching unused capabilities;
+- held incidents for row, field, provider, region, replay, or post-effect disclosure mismatches;
+- digest-only persistent execution state for Action Claim 1.4 executor results rather than retained row payloads.
+
+The Context Bridge normalizes claims from supported catalog or observability sources. It does not make the source system authoritative, and the in-process connector is not independently attested.
+
 ## Possible outcomes
 
 | Outcome | Meaning | Typical response |
@@ -61,7 +80,11 @@ An independent read of business state. Tool success messages and policy verdicts
 
 PALO-AI is published for isolated technical evaluation. It is not a production authorization service, certification, or independently assessed security boundary. Production adoption requires a threat model and organization-owned controls for identity, access, key custody, tenant isolation, monitoring, durability, recovery, retention, and independent assurance.
 
+The current matrix contains 40 capabilities: 5 implemented, 28 prototype, 7 specified, and 0 production-ready. The bundled SQLite, process-held keys, single-instance tasks, reference connectors, and same-host evidence boundary are explicit production gaps.
+
 - [Why PALO-AI](https://paloframework.org/PALO_AIWhy.html)
 - [PALO-AI Quickstarts](https://paloframework.org/PALO_AIQuickstarts.html)
 - [Capability Matrix](https://paloframework.org/PALO_AgenticCapabilityMatrix.html)
 - [Production Readiness](https://paloframework.org/PALO_AIProductionReadiness.html)
+- [Data Assurance Control Plane](https://github.com/sev7enITA/PALOframework/blob/main/docs/palo-data-assurance-control-plane.md)
+- [Release verification record](Release-Verification)
