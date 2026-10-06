@@ -10,6 +10,10 @@ It is not an independent audit, certification, legal determination, compliance c
 
 The [main-branch validation and Pages deployment](https://github.com/sev7enITA/PALOframework/actions/runs/37416146358) completed successfully on that commit: Linux build, Windows build and deployment all passed. This is a maintenance delivery, not a new framework version or a substantive review of the four overdue sources. The signed Reader service and the separately hosted `paloframework.org` website are outside this Pages deployment.
 
+The documentation follow-up [PR #48](https://github.com/sev7enITA/PALOframework/pull/48) was merged as `42d17508ddc836ae37076d9320cbbc672ea268cc`. Its [Linux and Windows validation and Pages deployment](https://github.com/sev7enITA/PALOframework/actions/runs/37417414823) passed, as did a fresh [Knowledge Reader synthetic monitor](https://github.com/sev7enITA/PALOframework/actions/runs/37417454811).
+
+The first [restored signal synchronization](https://github.com/sev7enITA/PALOframework/actions/runs/37417797760) built and deployed successfully, then raised the configured alert for one signal no longer present in the complete upstream snapshot. The [following synchronization](https://github.com/sev7enITA/PALOframework/actions/runs/37417963808) restored that saved state and completed successfully: 77 active signals, one retained revocation, zero new changes and no transport or signal alerts. The published collection digest matched the workflow result and the revocation history was preserved. Published source and release manifests also matched the validated build. The four framework source reviews remain explicitly overdue.
+
 For current transport health, manual synchronization and the published registry, use [Automation and Deployment](Automation-and-Deployment). Later maintenance runs must be checked against their own commit and artifact; the August observations below remain historical evidence.
 
 ## Historical release identity
