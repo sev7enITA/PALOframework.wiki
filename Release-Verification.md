@@ -4,7 +4,15 @@ This page records the public release identities, automated validation references
 
 It is not an independent audit, certification, legal determination, compliance conclusion, or production authorization.
 
-## Release identity
+## Maintenance verification on 6 October 2026
+
+[PR #47](https://github.com/sev7enITA/PALOframework/pull/47) was merged as [`ebacd8c`](https://github.com/sev7enITA/PALOframework/commit/ebacd8c350d374e5888353157c83527060941aba). It repairs publication blocked by expired source-review metadata, retaining verification dates and both semantic and Knowledge Reader integrity checks.
+
+The [main-branch validation and Pages deployment](https://github.com/sev7enITA/PALOframework/actions/runs/37416146358) completed successfully on that commit: Linux build, Windows build and deployment all passed. This is a maintenance delivery, not a new framework version or a substantive review of the four overdue sources. The signed Reader service and the separately hosted `paloframework.org` website are outside this Pages deployment.
+
+For current transport health, manual synchronization and the published registry, use [Automation and Deployment](Automation-and-Deployment). Later maintenance runs must be checked against their own commit and artifact; the August observations below remain historical evidence.
+
+## Historical release identity
 
 | Item | Recorded value |
 |---|---|
@@ -61,9 +69,9 @@ f33b272414a6df25eb0b7a6933eb32ab155ee6e546b1de66e8ed17b22ca6aa2b
 
 Later main-branch PALO-AI 2.7 and website changes are not the same artifact as the tagged archive. A rebuilt deployment requires a distinct publication identity and checksum.
 
-## Current maturity limits
+## Maturity limits and later evidence
 
-The capability matrix tracks 40 capabilities: 5 implemented, 28 prototype, 7 specified, and 0 production-ready.
+The August baseline tracks 40 capabilities: 5 implemented, 28 prototype, 7 specified, and 0 production-ready. The current matrix also displays six prototype rows from a separate unreleased swarm snapshot. The [17 September evidence assessment](https://github.com/sev7enITA/PALOframework/blob/main/docs/palo-status-2026-09-17.md) identifies the experimental ANS bridge, the 45-tool published runtime, the separate swarm evaluation and their remaining qualification limits.
 
 Current production gaps include:
 

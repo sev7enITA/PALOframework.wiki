@@ -48,4 +48,4 @@ Its full-cycle assurance path includes:
 
 PALO-AI does not replace the complete framework, and PALO-AM is not a competing product. Both are governed extensions within the PALO umbrella.
 
-The current PALO-AI 2.7 capability inventory tracks 40 capabilities. None is classified as production-ready; the bundled runtime remains denied by its strict production profile.
+The August PALO-AI 2.7 baseline tracks 40 capabilities. The current matrix additionally displays six prototype rows from the separate unreleased swarm snapshot. None is classified as production-ready; the bundled runtime remains denied by its strict production profile. See the [dated evidence assessment](https://github.com/sev7enITA/PALOframework/blob/main/docs/palo-status-2026-09-17.md) before interpreting these scopes as one release.

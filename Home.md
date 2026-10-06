@@ -2,11 +2,13 @@
 
 **Principled AI Lifecycle Orchestration**
 
-Current public baselines: **PALO Web 3.1.0** (23 August 2026) and the independently versioned **PALO-AI 2.7.0 developer preview** (25 August 2026).
+Versioned public baselines: **PALO Web 3.1.0** (23 August 2026) and the independently versioned **PALO-AI 2.7.0 developer preview** (25 August 2026).
 
 PALO is an open-source framework and toolkit for operational AI governance. It helps organizations translate principles, laws, standards, and risk signals into lifecycle decisions, controls, evidence, KPIs/KRIs, review gates, and accountable outcomes.
 
 > PALO is a governance support framework. It is not a certification body, does not provide legal advice, and does not replace organization-owned identity, security, risk, legal, audit, or assurance functions.
+
+This wiki is a navigation and operations guide. The [versioned repository documentation](https://github.com/sev7enITA/PALOframework/tree/main/docs), schemas, registries and [release manifest](https://github.com/sev7enITA/PALOframework/blob/main/release-manifest.json) provide the implementation references. PALO was conceived, created and is maintained by [Fabrizio Degni](https://paloframework.org/PALO_Community.html#creator).
 
 ## Choose the right PALO route
 
@@ -20,16 +22,21 @@ The three routes are complementary: PALO is the umbrella framework, PALO-AM is i
 
 ## Governance lifecycle
 
-PALO supports governance from initial purpose through retirement:
+PALO's canonical governance loop has six phases:
 
-1. **Ideation and ethical screening** — clarify purpose, affected people, expected value, and unacceptable uses.
-2. **Assessment and planning** — classify risk, assess fundamental-rights impacts, map stakeholders, and define controls.
-3. **Responsible development and validation** — test data, models, workflows, security, human oversight, and evidence requirements.
-4. **Deployment and monitoring** — approve release gates, monitor performance and risk, manage incidents, and preserve evidence.
-5. **Continuous improvement and decommissioning** — review changes, reassess context, retire safely, and retain accountable records.
+1. **Frame:** define purpose, ownership, affected people and boundaries.
+2. **Classify:** identify the system, context and applicable risk questions.
+3. **Assess:** evaluate risks, impacts, data and evidence gaps.
+4. **Control:** select controls, responsibilities and decision gates.
+5. **Measure:** collect indicators, evidence and monitoring results.
+6. **Prove & Review:** examine outcomes, preserve the evidence and reopen decisions when conditions change.
+
+These phases support the system lifecycle from ideation through deployment, monitoring and decommissioning. See the [semantic foundation](https://github.com/sev7enITA/PALOframework/blob/main/docs/palo-v3-semantic-foundation.md) for their canonical definitions.
 
 ## Start here
 
+- [Getting started and local build](Getting-Started)
+- [Automation and deployment](Automation-and-Deployment)
 - [Live PALO website](https://paloframework.org)
 - [Stakeholder onboarding](https://paloframework.org/designs/theory-to-practice-infographic/#onboarding)
 - [Documentation Library](https://paloframework.org/PALO_DocumentationLibrary.html)
@@ -56,7 +63,8 @@ The adapter is a community interoperability proposal maintained by PALO. It is n
 - PALO 3.1 provides the current governance control-plane and semantic baseline. PALO-AI is versioned independently.
 - PALO-AI v2.7, the reference runtime, Governance Hub, MCP transports, approval flows, data-assurance contracts, and connector examples are developer previews for isolated evaluation.
 - PALO-AI v2.7 adds Action Claim 1.4, payload-minimized external context evidence, purpose-bound Data Fitness Decisions, signed Data Disclosure Contracts and Receipts, AI system and agent registry records, tenant-bound MCP operations, and continuous invalidation.
-- The capability inventory contains 40 tracked capabilities: 5 implemented, 28 prototype, 7 specified, and 0 production-ready.
+- The August baseline contains 40 runtime capabilities: 5 implemented, 28 prototype, 7 specified, and 0 production-ready. The [current matrix](https://paloframework.org/PALO_AgenticCapabilityMatrix.html) also displays six prototype rows from a separate unreleased swarm snapshot. They are not part of the published runtime.
+- The [17 September evidence assessment](https://github.com/sev7enITA/PALOframework/blob/main/docs/palo-status-2026-09-17.md) separates the published 45-tool runtime, experimental ANS SDK bridge, unreleased swarm snapshot and dedicated six-tool Knowledge Reader.
 - Preview components must not be treated as production authorization services or unavoidable security boundaries.
 - Production use requires organization-owned identity, access control, key custody, tenant isolation, monitoring, resilience, retention, legal review, and independent security assurance.
 

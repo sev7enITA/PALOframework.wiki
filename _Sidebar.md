@@ -5,6 +5,7 @@
 - [Governance Routes](Governance-Routes)
 - [PALO-AI and Agentic Assurance](PALO-AI-and-Agentic-Assurance)
 - [Release Verification](Release-Verification)
+- [Automation and Deployment](Automation-and-Deployment)
 - [Microsoft AGT Interoperability](Microsoft-AGT-Interoperability)
 - [Contributing and Security](Contributing-and-Security)
 

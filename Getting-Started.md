@@ -6,36 +6,42 @@ The fastest route is the [PALO Stakeholder Onboarding](https://paloframework.org
 
 Experienced users can browse the [Platform Map](https://paloframework.org/PALO_PlatformMap.html) or open any module directly from [paloframework.org](https://paloframework.org).
 
-## Run the static website locally
+## Build and run the website locally
+
+Use Node.js 22 or 24 (CI pins 22.22.0), npm and Python 3. Build the same allowlisted publication artifact used by GitHub Pages:
 
 ```bash
 git clone https://github.com/sev7enITA/PALOframework.git
 cd PALOframework
-python3 -m http.server 8000
-```
-
-Open `http://localhost:8000` in a modern browser.
-
-## Validate the publication build
-
-The repository uses an allowlisted, deterministic build process.
-
-```bash
 npm ci
+npm ci --prefix governance-hub --ignore-scripts
+npm run sources:age
+npm run validate
 npm run build
 npm run validate:dist
 npm run build:check
+python3 -m http.server 8000 --directory dist
 ```
 
-The complete P0 sequence also installs the checksum-verified OPA binary, validates the agentic contracts and reference runtime, builds the allowlisted distribution, checks its exact inventory, and runs browser smoke tests:
+Open `http://localhost:8000`. Serving `dist` over HTTP includes the built Governance Hub and supports JSON loading. Edit source files and rebuild; do not edit generated files in `dist`.
+
+`sources:age` marks expired source checkpoints `review-due` without pretending the source was checked again. It verifies both release manifests before updating the affected digests. See [Automation and Deployment](Automation-and-Deployment).
+
+## Run the full local release gate
+
+After installing the root dependencies, install the browser and run the P0 checks:
 
 ```bash
+npx playwright install chromium
+npm run sources:age
 npm run p0
 ```
 
+P0 installs the locked Governance Hub dependencies and checksum-verified OPA binary, validates the reference runtime and source, checks the deterministic build, and runs browser smoke tests. On Linux, Playwright may also need operating-system browser dependencies. PostgreSQL RLS tests require a dedicated test database via `PALO_HUB_TEST_DATABASE_URL`; without it, the optional database tests are skipped. The GitHub Linux job provisions its own PostgreSQL service and runs these checks. The [release checklist](https://github.com/sev7enITA/PALOframework/blob/main/docs/production-release-commit-checklist.md) covers the wider release procedure.
+
 ## Evaluate the PALO-AI developer preview
 
-The current repository requires Node.js 22 or newer and OPA. Use the reference runtime only with synthetic data and non-consequential tools.
+The current repository requires Node.js 22 or 24 and OPA. Use the reference runtime only with synthetic data and non-consequential tools.
 
 ```bash
 npm ci

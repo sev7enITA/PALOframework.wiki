@@ -80,7 +80,7 @@ The Context Bridge normalizes claims from supported catalog or observability sou
 
 PALO-AI is published for isolated technical evaluation. It is not a production authorization service, certification, or independently assessed security boundary. Production adoption requires a threat model and organization-owned controls for identity, access, key custody, tenant isolation, monitoring, durability, recovery, retention, and independent assurance.
 
-The current matrix contains 40 capabilities: 5 implemented, 28 prototype, 7 specified, and 0 production-ready. The bundled SQLite, process-held keys, single-instance tasks, reference connectors, and same-host evidence boundary are explicit production gaps.
+The August baseline contains 40 capabilities: 5 implemented, 28 prototype, 7 specified, and 0 production-ready. The current matrix adds six prototype rows explicitly labelled as a separate unreleased swarm snapshot; these do not expand the published runtime. The bundled SQLite, process-held keys, single-instance tasks, reference connectors, and same-host evidence boundary are explicit production gaps.
 
 - [Why PALO-AI](https://paloframework.org/PALO_AIWhy.html)
 - [PALO-AI Quickstarts](https://paloframework.org/PALO_AIQuickstarts.html)
