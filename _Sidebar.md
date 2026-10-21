@@ -14,3 +14,5 @@
 - [Live website](https://paloframework.org)
 - [Documentation Library](https://paloframework.org/PALO_DocumentationLibrary.html)
 - [GitHub repository](https://github.com/sev7enITA/PALOframework)
+
+- [AI Maturity Assessment](AI-Maturity-Assessment)

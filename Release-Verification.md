@@ -4,6 +4,18 @@ This page records the public release identities, automated validation references
 
 It is not an independent audit, certification, legal determination, compliance conclusion, or production authorization.
 
+## AI Maturity Assessment publication on 21 October 2026
+
+[PR #49](https://github.com/sev7enITA/PALOframework/pull/49) adds the [Two-Lens AI Maturity Assessment](https://paloframework.org/PALO_AIMaturity.html), an experimental browser-local rubric with 22 questions and four governance pillars. It was merged as [`ae71c7c`](https://github.com/sev7enITA/PALOframework/commit/ae71c7ca6f31e48cb788f833788f67c046514a15).
+
+Two GLM-5.2 static-review rounds examined the code and supplied BCG report. The final review reported no residual blockers; it did not execute tests or establish empirical validity. [Finding dispositions](https://github.com/sev7enITA/PALOframework/blob/main/audit/ai-maturity-2026-10-21/glm-review-disposition.md) record accepted fixes, withdrawn false positives and preserved provenance safeguards.
+
+The [final pull-request CI run](https://github.com/sev7enITA/PALOframework/actions/runs/39537647846) passed Linux and Windows builds, source and distribution validation, deterministic rebuild, browser smoke, Governance Hub checks and container builds. The ANS SDK check also passed. Local assessment tests passed 25/25. The distribution contains 496 files; browser smoke covers 113 public HTML pages. Those are functional checks, not independent certification or runtime production qualification.
+
+The canonical Hostinger site received a 23-file scoped update preserving its newer existing content and source-review registry. All 23 public responses matched the expected SHA-256 payloads after extraction. A rollback archive of overwritten files is retained outside public_html. The update includes the homepage, Assessment Path, Atlas, Documentation Library, Data Catalog, changelog, RSS, sitemap, release inventory and assistant discovery index. The wiki provides a [usage and methodology route](AI-Maturity-Assessment).
+
+The repository's source-age operation marks two overdue NIST references as review-due without renewing them. The canonical Hostinger site's independently maintained source registry was preserved. GitHub Pages deployment is verified separately against the merged commit.
+
 ## Maintenance verification on 6 October 2026
 
 [PR #47](https://github.com/sev7enITA/PALOframework/pull/47) was merged as [`ebacd8c`](https://github.com/sev7enITA/PALOframework/commit/ebacd8c350d374e5888353157c83527060941aba). It repairs publication blocked by expired source-review metadata, retaining verification dates and both semantic and Knowledge Reader integrity checks.
