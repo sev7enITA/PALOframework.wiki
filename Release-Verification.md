@@ -37,7 +37,18 @@ The illustrated [Document Workbench](https://paloframework.org/PALO_DocumentWork
 
 The Workbench page presents the existing engineering benchmark and preview boundaries. The Reader checks exercised its guide and browser controls. [Release commit `efb4d78`](https://github.com/sev7enITA/PALOframework/commit/efb4d78b80a1c4f3ff160d3b5355a18d1283919e)
 
-The illustrated updates to **PALO Governance for ChatGPT** and **Recognition** are in staging. Browser checks from 320 to 1440 px covered the plugin candidate's evidence and resources, and the Recognition ledger, citation copy and BibTeX download. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `2e0d803`](https://github.com/sev7enITA/PALOframework/commit/2e0d803257f1a093c6b1fa76db1a37cd4044d6b4)
+### PALO Governance for ChatGPT and Recognition
+
+The illustrated [PALO Governance for ChatGPT](https://paloframework.org/PALO_ChatGPTPlugin.html#evidence) and [Recognition](https://paloframework.org/PALO_Recognition.html#cite-palo) pages are live on the public PALO site. They provide quicker access to the candidate’s dated records and to the public citation ledger. [Public changelog](https://paloframework.org/CHANGELOG.html#plugin-recognition-update-19-december-2026)
+
+| Public page | Checks on 320 and 390 px emulated mobile layouts |
+| --- | --- |
+| PALO Governance for ChatGPT | Opened the evidence section, decoded the original screenshots, parsed the evaluation JSON and verified the technical PDF linked from the page. |
+| Recognition | Followed the research and citation routes, confirmed that the browser clipboard matched the displayed citation and downloaded and read the BibTeX file. |
+
+This entry records a website publication. The development page retains the dated candidate evidence and scope. [Release commit `e3dee4c`](https://github.com/sev7enITA/PALOframework/commit/e3dee4c19bfad31f11f3355e347b6f7b9b2db2c2)
+
+The illustrated updates to **Context Engineering** and **Behind PALO** are in staging. Browser checks from 320 to 1440 px covered the three-graph model, source links, film and caption links, the three original portraits, profile anchors and collaboration paths. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `c8ed2be`](https://github.com/sev7enITA/PALOframework/commit/c8ed2be73c867a815aa59eaedf281c190563e60a)
 
 ## AI Maturity Assessment publication on 21 October 2026
 
