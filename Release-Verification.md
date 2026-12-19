@@ -109,9 +109,13 @@ The [revised Guide Workbench](https://paloframework.org/PALO_Guide.html#guide-wo
 
 On the public site, touch checks at 320 and 390 px opened the Workbench directly, completed both form steps, generated a sample and a manual recommendation, verified local save, restore and reset, and checked the recommended handoff. All six phase labels and their artifacts fit within one screen at both mobile widths. Browser checks also passed at 768 and 1440 px. [Release commit `b444335`](https://github.com/sev7enITA/PALOframework/commit/b4443350fd5d3ff7bcfae1380d26168641144aff)
 
-### BlueprintBench overview and Corpus in staging
+### BlueprintBench overview and Corpus
 
-The illustrated overview and Corpus are ready for review in staging. Browser checks from 320 to 1440 px covered the three study tracks, study-counts JSON download, four Corpus section links, source metadata disclosures and navigation to Specification Generation. The exact SHA-256 values on the page matched the FAR, FTA and FEMA retained-edition PDFs. The issuing-body FEMA endpoint denied the automated request, and the Cal OES copy matched the recorded digest. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `0f19ee3`](https://github.com/sev7enITA/PALOframework/commit/0f19ee3c2e561dab2d28f0a1c424e5bf46df35ff)
+The illustrated [BlueprintBench overview](https://paloframework.org/PALO_BlueprintBench.html#tests) and [Corpus](https://paloframework.org/PALO_BlueprintBench_Corpus.html#real-documents) are live. [Public changelog](https://paloframework.org/CHANGELOG.html#blueprintbench-overview-corpus-update-19-december-2026)
+
+Mobile touch checks at 320 and 390 px opened Policy Interpretation, Process Interpretation and Specification Generation, downloaded and parsed the study-counts JSON, followed all four Corpus links, and opened the three source metadata disclosures. The FAR, FTA and FEMA retained-edition PDFs returned HTTP 200 and matched the SHA-256 values printed on the public page. The direct FTA and FEMA domains returned HTTP 403 to the automated link check. FTA's official page and the GitHub Corpus file, which rate-limited the initial check, were reachable in an independent web check. The NCDOT and Cal OES PDF copies remained accessible from Corpus.
+
+Browser checks also passed at 768 and 1440 px. [Release commit `fdbc1a8`](https://github.com/sev7enITA/PALOframework/commit/fdbc1a8c2a0b99dbfe66e5947bb92ffbae057384)
 
 ## AI Maturity Assessment publication on 21 October 2026
 
