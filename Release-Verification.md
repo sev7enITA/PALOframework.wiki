@@ -92,9 +92,20 @@ The illustrated [Regulatory Watch](https://paloframework.org/PALO_RegulatoryWatc
 
 Browser checks also passed at 768 and 1440 px. [Release commit `65e7fa3`](https://github.com/sev7enITA/PALOframework/commit/65e7fa376774fac9534c8eac5c6ebb21f8510db1)
 
-### European agentic governance proposal and Governance Data Catalog in staging
+### European agentic governance proposal and Governance Data Catalog
 
-The illustrated pages are ready for review in staging. Browser checks from 320 to 1440 px covered the European proposal's 12-control crosswalk and local workbench, including JSON export and re-import and CSV test-plan generation with a synthetic case. Checks on the Data Catalog covered the four resource routes and previews, expandable KPI example, registry download and FinOps ZIP checksum. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `18731da`](https://github.com/sev7enITA/PALOframework/commit/18731daa9ea447760883fa26f158b76e32f73953)
+The illustrated [European agentic governance proposal](https://paloframework.org/PALO_EUAgenticGovernance.html#workbench) and [Governance Data Catalog](https://paloframework.org/PALO_DataCatalog.html#governance-resources) are live. [Public changelog](https://paloframework.org/CHANGELOG.html#eu-governance-data-catalog-update-19-december-2026)
+
+| Public page | Checks on 320 and 390 px emulated mobile layouts |
+| --- | --- |
+| European agentic governance proposal | Opened the 12-control crosswalk and local toolkit. Exported a synthetic review as JSON, reset the form and re-imported the file. The CSV test plan contained twelve rows marked `NOT RUN`. |
+| Governance Data Catalog | Opened all four routes, decoded their previews, expanded the KPI example and downloaded the registry JSON, worked CSV and FinOps ZIP. The downloaded ZIP matched the published SHA-256 checksum. |
+
+Browser checks also passed at 768 and 1440 px. [Release commit `3c281c5`](https://github.com/sev7enITA/PALOframework/commit/3c281c5fe54061ee723527ce6a68832457f5328c)
+
+### Guide Workbench direct entry in staging
+
+The mobile direct-entry flow was prioritized for review. At 320 × 568 px, the first field begins at y422 and is fully visible on load. The optional synthetic example leaves form answers and saved data intact. An explicit run focuses the recommendation and brings the first phase into view. Verified validation, route handoff, local save and restore, and reset at widths from 320 to 1440 px. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `dbb0f5f`](https://github.com/sev7enITA/PALOframework/commit/dbb0f5fb6f3e2938d050656d282201afdbf12d2b)
 
 ## AI Maturity Assessment publication on 21 October 2026
 
