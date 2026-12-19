@@ -59,7 +59,20 @@ The illustrated [Context Engineering](https://paloframework.org/PALO_ContextEngi
 
 The tests exercised the public website and its documentation and media. [Release commit `7b4c975`](https://github.com/sev7enITA/PALOframework/commit/7b4c975db7844c6f561cc27400f73a662e14f0a7)
 
-The illustrated updates to **Decision Models** and **PALO Toolbox** are in staging. Browser checks from 320 to 1440 px covered the original infographic, benchmark notes, search across 21 model families and leads, and the Toolbox catalogue, lifecycle, privacy and store links. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `ff6aec6`](https://github.com/sev7enITA/PALOframework/commit/ff6aec6263c8751d06186d7303ec083a9bb302ae)
+### Decision Models and PALO Toolbox
+
+The illustrated [Decision Models](https://paloframework.org/PALO_DecisionModels.html#infographic) and [PALO Toolbox](https://paloframework.org/PALO_CompanionApp.html#tools) pages are live. [Public changelog](https://paloframework.org/CHANGELOG.html#decisions-toolbox-update-19-december-2026)
+
+| Public page | Checks on 320 and 390 px emulated mobile layouts |
+| --- | --- |
+| Decision Models | Loaded the original responsive infographic, navigated to the dated benchmark notes, filtered and reset the catalogue, and read the matching 21-entry CSV inventory. |
+| PALO Toolbox | Counted all eight tools, opened the lifecycle and privacy sections via the mobile navigation, and checked both store destinations. The links led to live Toolbox listings on the App Store and Google Play. |
+
+[Release commit `22a7018`](https://github.com/sev7enITA/PALOframework/commit/22a70189e4676fa0c9853476f6a28fce40a29b77)
+
+### Human Agency Risk Map and PALO Observatories in staging
+
+The next illustrated batch is ready for review in staging. Browser checks from 320 to 1440 px covered the Risk Map's 18 cases, category filters, expandable mitigations and Italian edition, plus the four Observatories routes, evidence disclosures, review workflow and links to the Atlas and implementation sources. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `46f7314`](https://github.com/sev7enITA/PALOframework/commit/46f73144f6b102384a2948d3e5f4157c69be8384)
 
 ## AI Maturity Assessment publication on 21 October 2026
 
