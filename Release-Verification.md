@@ -81,9 +81,20 @@ The illustrated [Human Agency Risk Map](https://paloframework.org/PALO_HumanAgen
 
 The browser checks also passed at 768 and 1440 px. [Release commit `0222164`](https://github.com/sev7enITA/PALOframework/commit/02221648828ebe4b5d2c8d610c0b1072e5b26c72)
 
-### Regulatory Watch and 2026 Tech Trends Observatory in staging
+### Regulatory Watch and 2026 Tech Trends Observatory
 
-The next illustrated batch is ready for review in staging. Browser checks from 320 to 1440 px covered Regulatory Watch's dated timeline, source-review record, evidence table and four PALO tools. In Tech Trends, the seven outlook tabs, shared themes and the 7 × 7 matrix worked at all tested widths. The matrix scrolls on mobile and keeps firm names visible. The sources section links to the relevant report editions where the publishers' general links have moved on. Both EUR-Lex destinations returned an automated-access challenge, so this check did not confirm document access. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `0d70d78`](https://github.com/sev7enITA/PALOframework/commit/0d70d78d22decd32dba23f86982636af572afb06)
+The illustrated [Regulatory Watch](https://paloframework.org/PALO_RegulatoryWatch.html#watch-timeline) and [2026 Tech Trends Observatory](https://paloframework.org/PALO_TechTrends2026.html#select-firm) are live. [Public changelog](https://paloframework.org/CHANGELOG.html#regulatory-tech-trends-update-19-december-2026)
+
+| Public page | Checks on 320 and 390 px emulated mobile layouts |
+| --- | --- |
+| Regulatory Watch | Opened the timeline and dated source review, checked the six evidence rows and four PALO tools, and followed the official source shortcuts. The two EUR-Lex endpoints returned HTTP 202 during browser automation. Both equivalent Publications Office destinations opened on mobile and were checked against the exact document identifiers. [Consolidated AI Act](https://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1) · [Digital Omnibus, Official Journal PDF](https://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1) |
+| Tech Trends | Switched among all seven outlooks, opened the shared themes, and scrolled the 49-cell matrix with firm labels kept in view. Checked source destinations and the dated editions used in the analysis. |
+
+Browser checks also passed at 768 and 1440 px. [Release commit `65e7fa3`](https://github.com/sev7enITA/PALOframework/commit/65e7fa376774fac9534c8eac5c6ebb21f8510db1)
+
+### European agentic governance proposal and Governance Data Catalog in staging
+
+The illustrated pages are ready for review in staging. Browser checks from 320 to 1440 px covered the European proposal's 12-control crosswalk and local workbench, including JSON export and re-import and CSV test-plan generation with a synthetic case. Checks on the Data Catalog covered the four resource routes and previews, expandable KPI example, registry download and FinOps ZIP checksum. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `18731da`](https://github.com/sev7enITA/PALOframework/commit/18731daa9ea447760883fa26f158b76e32f73953)
 
 ## AI Maturity Assessment publication on 21 October 2026
 
