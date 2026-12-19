@@ -8,7 +8,7 @@ Compare Direct execution, Verified outcome and Mismatch held in the same synthet
 
 Use the PALO-AM simulator to choose an action scope and autonomy level, see the suggested governance tier, save the case in the browser and export JSON or Markdown. [Agentic Governance Modality](https://paloframework.org/PALO_AgenticGovernance.html#simulator)
 
-See the mobile results and the status of the next illustrated pages. [19 December website release](Release-Verification#illustrated-website-release-on-19-december-2026)
+See the mobile results and the status of the next illustrated pages. [19 December website release](https://github.com/sev7enITA/PALOframework/wiki/Release-Verification#illustrated-website-release-on-19-december-2026)
 
 ## Full-cycle workflow
 
