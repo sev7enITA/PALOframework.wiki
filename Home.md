@@ -44,6 +44,7 @@ These phases support the system lifecycle from ideation through deployment, moni
 - [Assessment Path](https://paloframework.org/PALO_AssessmentPath.html)
 - [Two-Lens AI Maturity Assessment](AI-Maturity-Assessment)
 - [Governance Impact Assessment and TikTok staging case](Governance-Impact-Assessment)
+- [Illustrated website release and mobile checks](Release-Verification#illustrated-website-release-on-19-december-2026)
 - [Release verification record](Release-Verification)
 - [Repository README](https://github.com/sev7enITA/PALOframework#readme)
 - [Release history](https://github.com/sev7enITA/PALOframework/blob/main/CHANGELOG.md)
