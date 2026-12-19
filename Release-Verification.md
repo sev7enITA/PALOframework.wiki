@@ -105,7 +105,9 @@ Browser checks also passed at 768 and 1440 px. [Release commit `3c281c5`](https:
 
 ### Guide Workbench direct entry in staging
 
-The mobile direct-entry flow was prioritized for review. At 320 × 568 px, the first field begins at y422 and is fully visible on load. The optional synthetic example leaves form answers and saved data intact. An explicit run focuses the recommendation and brings the first phase into view. Verified validation, route handoff, local save and restore, and reset at widths from 320 to 1440 px. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `dbb0f5f`](https://github.com/sev7enITA/PALOframework/commit/dbb0f5fb6f3e2938d050656d282201afdbf12d2b)
+The guide now has four visual shortcuts, a two-step workbench and a six-phase map with the artifact produced at each phase. Route rationale, integration configuration and references are available through disclosures. At 390 px, the default page height fell from 10,430 to 3,759 px with disclosures closed. At 320 px, the first two fields and Continue fit in the initial Workbench viewport.
+
+Verified the direct anchor, validation, sample isolation, recommendation focus, handoff, local save and restore, and reset at widths from 320 to 1440 px. Compared 9,216 input combinations against the previous Guide and obtained identical route results. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `ee28a1a`](https://github.com/sev7enITA/PALOframework/commit/ee28a1a171407ba59808ba4e50e9f16e80babf77)
 
 ## AI Maturity Assessment publication on 21 October 2026
 
