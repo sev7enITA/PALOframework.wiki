@@ -70,9 +70,20 @@ The illustrated [Decision Models](https://paloframework.org/PALO_DecisionModels.
 
 [Release commit `22a7018`](https://github.com/sev7enITA/PALOframework/commit/22a70189e4676fa0c9853476f6a28fce40a29b77)
 
-### Human Agency Risk Map and PALO Observatories in staging
+### Human Agency Risk Map and PALO Observatories
 
-The next illustrated batch is ready for review in staging. Browser checks from 320 to 1440 px covered the Risk Map's 18 cases, category filters, expandable mitigations and Italian edition, plus the four Observatories routes, evidence disclosures, review workflow and links to the Atlas and implementation sources. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `46f7314`](https://github.com/sev7enITA/PALOframework/commit/46f73144f6b102384a2948d3e5f4157c69be8384)
+The illustrated [Human Agency Risk Map](https://paloframework.org/PALO_HumanAgencyRiskMap.html#agency-categories) and [PALO Observatories](https://paloframework.org/PALO_Observatories.html#observatory-register) are live. [Public changelog](https://paloframework.org/CHANGELOG.html#agency-observatories-update-19-december-2026)
+
+| Public page | Checks on 320 and 390 px emulated mobile layouts |
+| --- | --- |
+| Human Agency Risk Map | Loaded the illustrated cover, checked all four category filters and the return to all 18 cases, opened and closed a mitigation, followed the PALO tools links and switched to the Italian edition. |
+| PALO Observatories | Opened all four research disclosures, checked the four research routes and the evidence and implementation links, and navigated to the correct Atlas section. |
+
+The browser checks also passed at 768 and 1440 px. [Release commit `0222164`](https://github.com/sev7enITA/PALOframework/commit/02221648828ebe4b5d2c8d610c0b1072e5b26c72)
+
+### Regulatory Watch and 2026 Tech Trends Observatory in staging
+
+The next illustrated batch is ready for review in staging. Browser checks from 320 to 1440 px covered Regulatory Watch's dated timeline, source-review record, evidence table and four PALO tools. In Tech Trends, the seven outlook tabs, shared themes and the 7 × 7 matrix worked at all tested widths. The matrix scrolls on mobile and keeps firm names visible. The sources section links to the relevant report editions where the publishers' general links have moved on. Both EUR-Lex destinations returned an automated-access challenge, so this check did not confirm document access. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `0d70d78`](https://github.com/sev7enITA/PALOframework/commit/0d70d78d22decd32dba23f86982636af572afb06)
 
 ## AI Maturity Assessment publication on 21 October 2026
 
