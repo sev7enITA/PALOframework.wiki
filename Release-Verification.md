@@ -15,7 +15,18 @@ The public PALO site published illustrated entries for [Why PALO-AI](https://pal
 
 The tests exercised the synthetic browser workflows. The website publication is recorded in [`c1f619f`](https://github.com/sev7enITA/PALOframework/commit/c1f619ff6fe006c0f62f86de484b1d5ec5e69fdd).
 
-The illustrated updates to **PALO-AI Governance** and **Copilot Pilot** are in staging. Checks at 320, 390, 768 and 1440 px covered the control diagram, the bounded pilot evidence and links to the original resources. The historical video opened with its English captions on the 390 px mobile profile. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `a8d951f`](https://github.com/sev7enITA/PALOframework/commit/a8d951fe73ac3e33af8d8a1e46aa1b88265d4854)
+### PALO-AI Governance and Copilot Pilot
+
+The [PALO-AI Governance control diagram](https://paloframework.org/PALO_AIGovernance.html#control-path) and the [Copilot Pilot evidence page](https://paloframework.org/PALO_CopilotPilot.html#evidence) are live on the public PALO site. This website release improves how readers reach and inspect the existing material. [Public changelog](https://paloframework.org/CHANGELOG.html#governance-copilot-update-19-december-2026)
+
+| Public page | Checks on 320 and 390 px emulated mobile layouts |
+| --- | --- |
+| PALO-AI Governance | Opened the five-step control diagram and verified its three outcomes, the nine-step lifecycle, the release links and the original workspace screenshot. |
+| Copilot Pilot | Opened the bounded synthetic case, the original screenshots, the transcript and its public JSON evidence. Started playback of the 120-second historical film and confirmed active English captions on both profiles. |
+
+The historical film covers an earlier milestone. The dated synthetic evidence records the later execution and replay. The pilot remains a bounded evaluation candidate. [Release commit `0cfbb5a`](https://github.com/sev7enITA/PALOframework/commit/0cfbb5aec6c159b11aa858fa68769d8fd128683c)
+
+The illustrated updates to **Document Workbench** and **PALO Reader in IBM Bob** are in staging. Browser checks from 320 to 1440 px covered the Workbench workflow and benchmarks and the Reader setup, example controls and guide links. Mobile checks also covered the captioned Workbench film and the Reader PDF download. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `1313391`](https://github.com/sev7enITA/PALOframework/commit/13133918b3cb26f3418bbadf6250c45f4c37adf9)
 
 ## AI Maturity Assessment publication on 21 October 2026
 
