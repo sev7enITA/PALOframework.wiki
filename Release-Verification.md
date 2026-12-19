@@ -48,7 +48,18 @@ The illustrated [PALO Governance for ChatGPT](https://paloframework.org/PALO_Cha
 
 This entry records a website publication. The development page retains the dated candidate evidence and scope. [Release commit `e3dee4c`](https://github.com/sev7enITA/PALOframework/commit/e3dee4c19bfad31f11f3355e347b6f7b9b2db2c2)
 
-The illustrated updates to **Context Engineering** and **Behind PALO** are in staging. Browser checks from 320 to 1440 px covered the three-graph model, source links, film and caption links, the three original portraits, profile anchors and collaboration paths. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `c8ed2be`](https://github.com/sev7enITA/PALOframework/commit/c8ed2be73c867a815aa59eaedf281c190563e60a)
+### Context Engineering and Behind PALO
+
+The illustrated [Context Engineering](https://paloframework.org/PALO_ContextEngineering.html#model) and [Behind PALO](https://paloframework.org/PALO_Community.html#team-portraits) pages are live on the public PALO site. The updated pages bring the three-graph model and the contributor profiles into direct reach. [Public changelog](https://paloframework.org/CHANGELOG.html#context-community-update-19-december-2026)
+
+| Public page | Checks on 320 and 390 px emulated mobile layouts |
+| --- | --- |
+| Context Engineering | Opened the Knowledge, Context and Procedure diagram. Started the case video and confirmed active English captions on both profiles. |
+| Behind PALO | Loaded the three original portraits and followed each portrait to its biography. Confirmed the creator anchor and the collaboration route. |
+
+The tests exercised the public website and its documentation and media. [Release commit `7b4c975`](https://github.com/sev7enITA/PALOframework/commit/7b4c975db7844c6f561cc27400f73a662e14f0a7)
+
+The illustrated updates to **Decision Models** and **PALO Toolbox** are in staging. Browser checks from 320 to 1440 px covered the original infographic, benchmark notes, search across 21 model families and leads, and the Toolbox catalogue, lifecycle, privacy and store links. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `ff6aec6`](https://github.com/sev7enITA/PALOframework/commit/ff6aec6263c8751d06186d7303ec083a9bb302ae)
 
 ## AI Maturity Assessment publication on 21 October 2026
 

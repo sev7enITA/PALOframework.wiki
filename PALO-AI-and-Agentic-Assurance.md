@@ -12,6 +12,8 @@ Follow the control path from the proposal to the observed effect. The Copilot Pi
 
 Use the read-only Reader guide to copy the IBM Bob configuration, inspect the examples and download the walkthrough. [PALO Reader in IBM Bob](https://paloframework.org/PALO_IBMBob.html#setup)
 
+See how Knowledge, Context and Procedure connect evidence to the next authorized action. [Context Engineering](https://paloframework.org/PALO_ContextEngineering.html#model)
+
 See the mobile results and the status of the next illustrated pages. [19 December website release](https://github.com/sev7enITA/PALOframework/wiki/Release-Verification#illustrated-website-release-on-19-december-2026)
 
 ## Full-cycle workflow
