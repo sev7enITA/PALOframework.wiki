@@ -103,11 +103,15 @@ The illustrated [European agentic governance proposal](https://paloframework.org
 
 Browser checks also passed at 768 and 1440 px. [Release commit `3c281c5`](https://github.com/sev7enITA/PALOframework/commit/3c281c5fe54061ee723527ce6a68832457f5328c)
 
-### Guide Workbench direct entry in staging
+### Visual Guide and Workbench
 
-The guide now has four visual shortcuts, a two-step workbench and a six-phase map with the artifact produced at each phase. Route rationale, integration configuration and references are available through disclosures. At 390 px, the default page height fell from 10,430 to 3,759 px with disclosures closed. At 320 px, the first two fields and Continue fit in the initial Workbench viewport.
+The [revised Guide Workbench](https://paloframework.org/PALO_Guide.html#guide-workbench) is live. Four shortcuts lead to the Workbench, the lifecycle map, integration and tools. At 390 px the default page was measured to be about 64% shorter with disclosures closed. [Public changelog](https://paloframework.org/CHANGELOG.html#guide-workbench-update-19-december-2026)
 
-Verified the direct anchor, validation, sample isolation, recommendation focus, handoff, local save and restore, and reset at widths from 320 to 1440 px. Compared 9,216 input combinations against the previous Guide and obtained identical route results. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `ee28a1a`](https://github.com/sev7enITA/PALOframework/commit/ee28a1a171407ba59808ba4e50e9f16e80babf77)
+On the public site, touch checks at 320 and 390 px opened the Workbench directly, completed both form steps, generated a sample and a manual recommendation, verified local save, restore and reset, and checked the recommended handoff. All six phase labels and their artifacts fit within one screen at both mobile widths. Browser checks also passed at 768 and 1440 px. [Release commit `b444335`](https://github.com/sev7enITA/PALOframework/commit/b4443350fd5d3ff7bcfae1380d26168641144aff)
+
+### BlueprintBench overview and Corpus in staging
+
+The illustrated overview and Corpus are ready for review in staging. Browser checks from 320 to 1440 px covered the three study tracks, study-counts JSON download, four Corpus section links, source metadata disclosures and navigation to Specification Generation. The exact SHA-256 values on the page matched the FAR, FTA and FEMA retained-edition PDFs. The issuing-body FEMA endpoint denied the automated request, and the Cal OES copy matched the recorded digest. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `0f19ee3`](https://github.com/sev7enITA/PALOframework/commit/0f19ee3c2e561dab2d28f0a1c424e5bf46df35ff)
 
 ## AI Maturity Assessment publication on 21 October 2026
 
