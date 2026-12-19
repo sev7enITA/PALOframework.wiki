@@ -26,7 +26,18 @@ The [PALO-AI Governance control diagram](https://paloframework.org/PALO_AIGovern
 
 The historical film covers an earlier milestone. The dated synthetic evidence records the later execution and replay. The pilot remains a bounded evaluation candidate. [Release commit `0cfbb5a`](https://github.com/sev7enITA/PALOframework/commit/0cfbb5aec6c159b11aa858fa68769d8fd128683c)
 
-The illustrated updates to **Document Workbench** and **PALO Reader in IBM Bob** are in staging. Browser checks from 320 to 1440 px covered the Workbench workflow and benchmarks and the Reader setup, example controls and guide links. Mobile checks also covered the captioned Workbench film and the Reader PDF download. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `1313391`](https://github.com/sev7enITA/PALOframework/commit/13133918b3cb26f3418bbadf6250c45f4c37adf9)
+### Document Workbench and PALO Reader in IBM Bob
+
+The illustrated [Document Workbench](https://paloframework.org/PALO_DocumentWorkbench.html) and [PALO Reader in IBM Bob](https://paloframework.org/PALO_IBMBob.html) are live on the public PALO site. The updated pages bring the local document workflow and the Reader setup guide into direct reach. [Public changelog](https://paloframework.org/CHANGELOG.html#workbench-bob-update-19-december-2026)
+
+| Public page | Checks on 320 and 390 px emulated mobile layouts |
+| --- | --- |
+| Document Workbench | Opened the workflow, inspected the three benchmark charts and three result rows, and downloaded the CSV. Started the 239-second film with active English captions on both profiles. |
+| PALO Reader in IBM Bob | Copied the configuration through the browser clipboard, parsed its JSON and downloaded the PDF walkthrough. |
+
+The Workbench page presents the existing engineering benchmark and preview boundaries. The Reader checks exercised its guide and browser controls. [Release commit `efb4d78`](https://github.com/sev7enITA/PALOframework/commit/efb4d78b80a1c4f3ff160d3b5355a18d1283919e)
+
+The illustrated updates to **PALO Governance for ChatGPT** and **Recognition** are in staging. Browser checks from 320 to 1440 px covered the plugin candidate's evidence and resources, and the Recognition ledger, citation copy and BibTeX download. [Staging pull request #76](https://github.com/sev7enITA/PALOframework/pull/76) · [Staging revision `2e0d803`](https://github.com/sev7enITA/PALOframework/commit/2e0d803257f1a093c6b1fa76db1a37cd4044d6b4)
 
 ## AI Maturity Assessment publication on 21 October 2026
 

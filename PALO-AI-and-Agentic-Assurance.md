@@ -10,6 +10,8 @@ Use the PALO-AM simulator to choose an action scope and autonomy level, see the 
 
 Follow the control path from the proposal to the observed effect. The Copilot Pilot provides a bounded synthetic case with a machine-readable record and a historical film with English captions. [PALO-AI Governance](https://paloframework.org/PALO_AIGovernance.html#control-path) · [Copilot Pilot evidence](https://paloframework.org/PALO_CopilotPilot.html#evidence)
 
+Use the read-only Reader guide to copy the IBM Bob configuration, inspect the examples and download the walkthrough. [PALO Reader in IBM Bob](https://paloframework.org/PALO_IBMBob.html#setup)
+
 See the mobile results and the status of the next illustrated pages. [19 December website release](https://github.com/sev7enITA/PALOframework/wiki/Release-Verification#illustrated-website-release-on-19-december-2026)
 
 ## Full-cycle workflow
